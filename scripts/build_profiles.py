@@ -39,9 +39,14 @@ def main():
     p=argparse.ArgumentParser();p.add_argument('--clash',type=Path,required=True);p.add_argument('--stash',type=Path,required=True);p.add_argument('--out',type=Path,required=True);a=p.parse_args()
     if ROOT in a.out.resolve().parents or a.out.resolve()==ROOT:raise ValueError('private output must be outside public repo')
     a.out.mkdir(parents=True,exist_ok=True);a.out.chmod(0o700)
-    docs=[yaml.safe_load(v.read_text()) for v in (a.clash,a.stash)]
+    raw=[v.read_text() for v in (a.clash,a.stash)]
+    docs=[yaml.safe_load(v) for v in raw]
+    # A Stash subscription marker contains the user's private link. Preserve it
+    # only inside the explicitly private output directory, never in the manifest.
+    first=raw[1].splitlines()[0] if raw[1] else ''
+    marker=first+'\n' if first.startswith('#SUBSCRIBED https://') else ''
     new=[build(d) for d in docs];assert new[0]['rules']==new[1]['rules']
     for name,d in zip(('Clash-统一规则-测试.yaml','Stash-统一规则-测试.yaml'),new):
-        f=a.out/name;f.write_text(yaml.safe_dump(d,allow_unicode=True,sort_keys=False));f.chmod(0o600)
+        f=a.out/name;f.write_text((marker if name.startswith('Stash') else '')+yaml.safe_dump(d,allow_unicode=True,sort_keys=False));f.chmod(0o600)
     print('same rule order:',len(new[0]['rules']),'providers:',len(new[0]['rule-providers']),'all other settings identical')
 if __name__=='__main__':main()
