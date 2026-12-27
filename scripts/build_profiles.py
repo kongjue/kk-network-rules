@@ -22,7 +22,10 @@ def build(doc):
         # Preserve only platform-specific download transport and cache-path settings
         # from the existing configuration. Common rule source and order are authoritative.
         q=copy.deepcopy(old.get(name,{}));q.update(p)
-        if 'path' not in q:q['path']='./ruleset/kk-'+p['url'].split('/')[-1]
+        # Stash omits optional type/path on its existing remote providers.
+        baseline=old.get(name) or next(iter(old.values()))
+        if 'type' not in baseline:q.pop('type',None)
+        if 'path' not in q and 'path' in baseline:q['path']='./ruleset/kk-'+p['url'].split('/')[-1]
         providers[name]=q
     for rule in m['rules']:
         p=rule.split(',')
