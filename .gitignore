@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.private/
+*.local.yaml
+*.local.yml
+.env
