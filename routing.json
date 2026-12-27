@@ -1,0 +1,222 @@
+{
+  "rule-providers": {
+    "Direct": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 86400,
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Direct.list"
+    },
+    "Reject": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 86400,
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Reject.list"
+    },
+    "AppleServers": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 86400,
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/AppleServers.list"
+    },
+    "Microsoft": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 86400,
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Microsoft.list"
+    },
+    "Github": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 86400,
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Github.list"
+    },
+    "Google": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 86400,
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Google.list"
+    },
+    "Telegram": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 86400,
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Telegram.list"
+    },
+    "Twitter": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 86400,
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Twitter.list"
+    },
+    "Facebook": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 86400,
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Facebook.list"
+    },
+    "Steam": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 86400,
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Steam.list"
+    },
+    "Epic": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 86400,
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Epic.list"
+    },
+    "AI": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 86400,
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/AI.list"
+    },
+    "Emby": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 86400,
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Emby.list"
+    },
+    "Spotify": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 86400,
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Spotify.list"
+    },
+    "Bahamut": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 86400,
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Bahamut.list"
+    },
+    "Netflix": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 86400,
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Netflix.list"
+    },
+    "Disney": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 86400,
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Disney.list"
+    },
+    "PrimeVideo": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 86400,
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/PrimeVideo.list"
+    },
+    "HBO": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 86400,
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/HBO.list"
+    },
+    "TikTok": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 86400,
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/TikTok.list"
+    },
+    "Proxy": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 86400,
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Proxy.list"
+    },
+    "KK-AI": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 21600,
+      "url": "https://raw.githubusercontent.com/kongjue/kk-network-rules/main/rules/kk-ai.list"
+    },
+    "KK-V2Fly-AI": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 21600,
+      "url": "https://raw.githubusercontent.com/kongjue/kk-network-rules/main/rules/v2fly-ai.list"
+    },
+    "KK-GoogleAuth": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 21600,
+      "url": "https://raw.githubusercontent.com/kongjue/kk-network-rules/main/rules/kk-google-auth.list"
+    },
+    "KK-Domestic": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 21600,
+      "url": "https://raw.githubusercontent.com/kongjue/kk-network-rules/main/rules/sukka-domestic.list"
+    }
+  },
+  "rules": [
+    "DOMAIN-SUFFIX,home,DIRECT",
+    "DOMAIN-SUFFIX,lan,DIRECT",
+    "DOMAIN-SUFFIX,local,DIRECT",
+    "IP-CIDR,0.0.0.0/8,DIRECT,no-resolve",
+    "IP-CIDR,10.0.0.0/8,DIRECT,no-resolve",
+    "IP-CIDR,100.64.0.0/10,DIRECT,no-resolve",
+    "IP-CIDR,127.0.0.0/8,DIRECT,no-resolve",
+    "IP-CIDR,169.254.0.0/16,DIRECT,no-resolve",
+    "IP-CIDR,172.16.0.0/12,DIRECT,no-resolve",
+    "IP-CIDR,192.168.0.0/16,DIRECT,no-resolve",
+    "IP-CIDR,224.0.0.0/4,DIRECT,no-resolve",
+    "IP-CIDR6,::1/128,DIRECT,no-resolve",
+    "IP-CIDR6,fc00::/7,DIRECT,no-resolve",
+    "IP-CIDR6,fe80::/10,DIRECT,no-resolve",
+    "RULE-SET,Direct,DIRECT",
+    "RULE-SET,Reject,REJECT",
+    "RULE-SET,KK-AI,AI服务",
+    "RULE-SET,KK-V2Fly-AI,AI服务",
+    "RULE-SET,AI,AI服务",
+    "RULE-SET,Telegram,电报消息",
+    "RULE-SET,Twitter,社交平台",
+    "RULE-SET,Facebook,社交平台",
+    "RULE-SET,TikTok,社交平台",
+    "RULE-SET,Steam,游戏平台",
+    "RULE-SET,Epic,游戏平台",
+    "RULE-SET,KK-GoogleAuth,AI服务",
+    "RULE-SET,Google,谷歌服务",
+    "RULE-SET,Github,微软服务",
+    "RULE-SET,Microsoft,微软服务",
+    "RULE-SET,Emby,Emby",
+    "RULE-SET,Spotify,Spotify",
+    "RULE-SET,Bahamut,流媒体",
+    "RULE-SET,Netflix,流媒体",
+    "RULE-SET,Disney,流媒体",
+    "RULE-SET,PrimeVideo,流媒体",
+    "RULE-SET,HBO,流媒体",
+    "RULE-SET,KK-Domestic,DIRECT",
+    "RULE-SET,Proxy,国外网站",
+    "RULE-SET,AppleServers,苹果服务",
+    "GEOIP,CN,DIRECT",
+    "MATCH,兜底分流"
+  ]
+}

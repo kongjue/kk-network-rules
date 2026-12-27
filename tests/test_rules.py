@@ -1,5 +1,5 @@
 # coding: utf-8
-import sys,unittest,re
+import sys,unittest,re,json,urllib.parse
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'scripts'))
 from sync import valid_host,v2rows,sukka_rows
@@ -25,6 +25,14 @@ class Rules(unittest.TestCase):
   rows=lines('sukka-domestic.list')
   for h in ('taobao.com','alipay.com','jd.com','meituan.com','10086.cn','10010.com','cmbchina.com','icbc.com.cn'):
    self.assertTrue(any((h==v or h.endswith('.'+v)) if k=='DOMAIN-SUFFIX' else h==v for k,v in (x.split(',') for x in rows)),h)
+ def test_shared_routing(self):
+  m=json.loads((ROOT/'routing.json').read_text());providers=m['rule-providers'];rules=m['rules'];self.assertEqual(rules[-1],'MATCH,兜底分流')
+  self.assertLess(rules.index('RULE-SET,KK-AI,AI服务'),rules.index('RULE-SET,Google,谷歌服务'))
+  self.assertLess(rules.index('RULE-SET,KK-Domestic,DIRECT'),rules.index('RULE-SET,Proxy,国外网站'))
+  for row in rules:
+   if row.startswith('RULE-SET,'):self.assertIn(row.split(',')[1],providers)
+  for p in providers.values():
+   self.assertLessEqual(set(p),{'type','format','behavior','interval','url'});u=urllib.parse.urlsplit(p['url']);self.assertEqual(u.netloc,'raw.githubusercontent.com');self.assertFalse(u.query or u.fragment)
  def test_no_private_config(self):
   for p in ROOT.rglob('*'):
    if p.is_file() and p.suffix in ('.list','.txt','.json','.yaml','.yml'):
