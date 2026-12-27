@@ -19,6 +19,10 @@ class Rules(unittest.TestCase):
   rows=set(lines('kk-ai.list'))
   for h in ('notebook.google.com','notebook.google','notebooklm.google.com','gemini.google.com','chatgpt.com','claude.ai'):
    self.assertIn('DOMAIN-SUFFIX,'+h,rows)
+  for h in ('muse.ai','meta.ai','metaaiusercontent.com','metaaivm.com','ecto1usercontent.com','meta-agents-apps.workers.dev','auth.meta.com','accountscenter.meta.com'):
+   self.assertIn('DOMAIN-SUFFIX,'+h,rows)
+  for h in ('facebook.com','instagram.com','fbcdn.net','meta.com','workers.dev'):
+   self.assertNotIn('DOMAIN-SUFFIX,'+h,rows)
   for h in ('labstailwind.pa.googleapis.com','notebooklm.googleapis.com'):
    self.assertIn('DOMAIN,'+h,rows)
  def test_domestic(self):
