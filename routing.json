@@ -199,7 +199,7 @@
     "RULE-SET,Telegram,电报消息",
     "RULE-SET,Twitter,社交平台",
     "RULE-SET,Facebook,社交平台",
-    "RULE-SET,TikTok,社交平台",
+    "RULE-SET,TikTok,TikTok",
     "RULE-SET,Steam,游戏平台",
     "RULE-SET,Epic,游戏平台",
     "RULE-SET,KK-GoogleAuth,AI服务",

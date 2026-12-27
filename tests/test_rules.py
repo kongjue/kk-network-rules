@@ -31,6 +31,8 @@ class Rules(unittest.TestCase):
    self.assertTrue(any((h==v or h.endswith('.'+v)) if k=='DOMAIN-SUFFIX' else h==v for k,v in (x.split(',') for x in rows)),h)
  def test_shared_routing(self):
   m=json.loads((ROOT/'routing.json').read_text());providers=m['rule-providers'];rules=m['rules'];self.assertEqual(rules[-1],'MATCH,兜底分流')
+  self.assertIn('RULE-SET,TikTok,TikTok',rules);self.assertNotIn('RULE-SET,TikTok,社交平台',rules)
+  self.assertLess(rules.index('RULE-SET,TikTok,TikTok'),rules.index('RULE-SET,Proxy,国外网站'))
   self.assertLess(rules.index('RULE-SET,KK-AI,AI服务'),rules.index('RULE-SET,Google,谷歌服务'))
   self.assertLess(rules.index('RULE-SET,KK-Domestic,DIRECT'),rules.index('RULE-SET,Proxy,国外网站'))
   for row in rules:

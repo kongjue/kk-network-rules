@@ -19,3 +19,5 @@ python3 scripts/build_profiles.py --clash /outside/clash.yaml --stash /outside/s
 ```
 
 参考：[Stash 规则集文档](https://stash.wiki/rules/rule-set) · [Mihomo 规则集](https://wiki.metacubex.one/config/rule-providers/) · [V2Fly](https://github.com/v2fly/domain-list-community) · [Sukka](https://github.com/SukkaW/Surge)
+
+TikTok 使用独立手动选择策略组（默认日本，联动两端配置）；不再归入社交平台。上游自动同步不会修改此分组目标。
