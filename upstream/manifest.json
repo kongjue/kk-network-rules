@@ -4,7 +4,7 @@
     "url": "https://raw.githubusercontent.com/SukkaW/Surge/master/LICENSE"
   },
   "upstream/sukka/domestic.txt": {
-    "sha256": "926b121c33c6daae21e7ba9ef7a5b414d5bf9052f4c2f3767cb9beb6cb7f3963",
+    "sha256": "999c3017fc253102b8b431ea5967cd5d0d959f3325df75121ab86553cbec38f3",
     "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/master/Clash/non_ip/domestic.txt"
   },
   "upstream/v2fly/LICENSE": {
