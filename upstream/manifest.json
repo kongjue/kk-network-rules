@@ -19,9 +19,9 @@
   },
   "upstream/v2fly/google-deepmind": {
     "excluded_attribute_or_regexp": 0,
-    "sha256": "ba0590c877c0fbb518ee7e483a1276db376825640b163d81372f349733f5c915",
+    "sha256": "be373521a0b6f59a61a031e6b1e5575059c30b909507a3744840b29232f22f0f",
     "url": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/google-deepmind",
-    "valid_rows": 61
+    "valid_rows": 63
   },
   "upstream/v2fly/openai": {
     "excluded_attribute_or_regexp": 7,
